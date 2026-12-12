@@ -1,0 +1,100 @@
+/* Estilos complementares das páginas internas.
+   Depende das variáveis definidas em style.css (carregue-o antes). */
+
+/* Link ativo no menu */
+.nav-bar a.ativo {
+    color: var(--bg-space);
+    background-color: var(--blue-neon);
+    box-shadow: 0 0 15px var(--blue-glow);
+}
+
+/* Textos corridos das seções */
+.cenario p,
+.competicoes > p,
+.saiba-mais p {
+    font-size: 1.05rem;
+    color: var(--text-main);
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.cenario p:last-child {
+    margin-bottom: 0;
+}
+
+/* Grade de cards de competições */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 10px;
+}
+
+.card {
+    background: linear-gradient(160deg, rgba(29, 78, 216, 0.2), rgba(10, 20, 42, 0.6));
+    border: 1px solid rgba(0, 210, 255, 0.3);
+    border-radius: 14px;
+    padding: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue-neon);
+    box-shadow: 0 8px 25px var(--blue-glow);
+}
+
+.card .tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--bg-space);
+    background: var(--blue-neon);
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.15rem;
+    color: #93c5fd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.98rem;
+    color: var(--text-muted);
+}
+
+/* Links úteis */
+.saiba-mais ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.saiba-mais a {
+    color: var(--blue-neon);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px dashed rgba(0, 210, 255, 0.5);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.saiba-mais a:hover,
+.saiba-mais a:focus-visible {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .cenario p,
+    .competicoes > p,
+    .saiba-mais p {
+        text-align: left;
+    }
+}
